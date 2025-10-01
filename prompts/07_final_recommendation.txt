@@ -1,0 +1,9 @@
+This is a perfect analysis and a great player recommendation.
+
+Now, please synthesize everything we've discussed in our session into one final, concise paragraph. Structure it as a direct recommendation to the head coach.
+
+Your paragraph should include:
+1. The primary strategic focus (offense or defense).
+2. The data-driven reason for that focus (the performance gap in losses).
+3. The name of the single 'game changer' player identified.
+4. The data-driven reason why that specific player was chosen (high shot volume, low efficiency).
